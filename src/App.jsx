@@ -5,7 +5,6 @@ import About from './components/sections/About'
 import Protection from './components/sections/Protection'
 import Distinction from './components/sections/Distinction'
 import { CarouselSectionFirst, CarouselSectionSecond } from './components/sections/CarouselSection'
-import Partners from './components/sections/Partners'
 import Blog from './components/sections/Blog'
 import Contact from './components/sections/Contact'
 import Testimonials from './components/sections/Testimonials'
@@ -30,7 +29,6 @@ function HomePage() {
       </div>
       <About />
       <Testimonials />
-      <Partners />
       <Footer />
     </>
   )
